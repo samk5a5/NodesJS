@@ -1,1 +1,1 @@
-console1.log("Welocome.js");
+console.log("Welocome.js");
